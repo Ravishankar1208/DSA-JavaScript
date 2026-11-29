@@ -176,3 +176,40 @@ function isAnagram(s1, s2) {
 }
 
 module.exports = { isAnagram };
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+function mostWordsFound(sentences) {
+  // Write your logic here
+
+  let max=0;
+  for(let i=0; i<sentences.length; i++){
+    let sp = sentences[i].split(" ")
+    for(let j=0; j<sp.length; j++){
+
+      let count = sp.length;
+
+     if(count>max){
+      max = count
+     }
+    }
+  }
+  return max
+}
+
+module.exports = { mostWordsFound };
