@@ -113,3 +113,66 @@ function characterFrequency(str) {
 }
 
 module.exports = { characterFrequency };
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+/**
+ * Check if two strings are anagrams of each other.
+ * @param {string} s1 - First string
+ * @param {string} s2 - Second string
+ * @return {boolean} - true if anagrams, false otherwise
+ */
+function isAnagram(s1, s2) {
+    // Your code here
+
+     let arr = new Array(128).fill(0)
+
+        for(let i=0;i<s1.length; i++){
+
+           let asy = s1.charCodeAt(i)
+           arr[asy]= arr[asy]+1
+
+
+        }
+
+         for(let i=0;i<s2.length; i++){
+
+           let asy = s2.charCodeAt(i)
+           arr[asy]= arr[asy]-1
+
+
+        }
+
+        for(let i=0;i<arr.length; i++){
+
+            if(arr[i]!=0){
+
+                return false
+            }
+           
+        }
+         return true
+        
+}
+
+module.exports = { isAnagram };
