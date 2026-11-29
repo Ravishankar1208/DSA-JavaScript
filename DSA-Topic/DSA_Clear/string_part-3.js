@@ -213,3 +213,36 @@ function mostWordsFound(sentences) {
 }
 
 module.exports = { mostWordsFound };
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+class Solution {
+    sort(s) {
+//write your code here
+
+let sp = s.split(" ")
+
+
+    sp = sp.sort();
+
+
+return sp.join(" ");
+
+}
+}
+
+module.exports = Solution;
