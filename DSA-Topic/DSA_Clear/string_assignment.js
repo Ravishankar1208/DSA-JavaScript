@@ -78,3 +78,47 @@ module.exports = { Solution };
 
 
 
+// helper.js (template)
+function checkString(s) {
+  // Write your code here
+
+
+  let foundb = false
+  for(let i=0; i<s.length ; i++){
+
+    if(s[i]=== 'b' ){
+      foundb = !foundb
+    }
+
+    else if(s[i]==='a' && foundb === true){
+
+      return false
+    }
+  }
+  return true
+}
+
+module.exports = { checkString };
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
