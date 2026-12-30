@@ -31,3 +31,50 @@ module.exports = { countAsterisks };
 
 
 
+class Solution {
+  /**
+   * @param {string} s
+   * @param {string} letter
+   * @returns {number}
+   */
+  percentageLetter(s, letter) {
+    // Write your code here
+
+    let count = 0 ;
+
+    for(let i=0; i<s.length ; i++){
+
+      if(s[i]=== letter){
+        count++
+      }
+
+    }
+
+      let per = (count/s.length)*100
+
+      return Math.floor(per)
+
+  }
+}
+
+module.exports = { Solution };
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
