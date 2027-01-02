@@ -108,17 +108,3 @@ module.exports = { checkString };
 
 
 
-
-
-
-
-
-
-
-
-
-
-
-
-
-
